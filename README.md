@@ -6,7 +6,7 @@
 
 ## 在线演示
 
-👉 [https://cc11001100.github.io/hbase-01-architecture-overview/](https://cc11001100.github.io/hbase-01-architecture-overview/)
+👉 [https://hbase-hub.github.io/hbase-01-architecture-overview/](https://hbase-hub.github.io/hbase-01-architecture-overview/)
 
 ## 演示内容
 
@@ -31,8 +31,8 @@ npm run build    # 构建生产包
 
 ## 知识点矩阵
 
-本仓库属于 [HBase 动画演示矩阵](https://github.com/CC11001100/hbase-index) 的「架构总览」分类第 01 项。
-返回导航站：[HBase Hub](https://cc11001100.github.io/hbase-hub/)
+本仓库属于 [HBase 动画演示矩阵](https://github.com/hbase-hub/hbase-index) 的「架构总览」分类第 01 项。
+返回导航站：[HBase Hub](https://hbase-hub.github.io/hbase-hub/)
 
 ## License
 
